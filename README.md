@@ -1,21 +1,21 @@
-# Учебное портфолио Кирилла Андреева
+# Моё учебное портфолио
 
-Сайт на Hugo Extended с темой Blowfish, подключённой как Git submodule.
+**[Открыть сайт портфолио](https://kirill-and1.github.io/web-portfolio/)**
 
-## Локальный запуск
+Здесь я буду собирать свои учебные работы и ссылки на выполненные задания.
 
-В PowerShell из папки проекта:
+Сайт сделан на Hugo с темой Blowfish и опубликован через GitHub Pages.
 
-```powershell
-& "$env:LOCALAPPDATA\hugo-portfolio\hugo.exe" server -D
+## Как запустить на компьютере
+
+Нужны Git и Hugo Extended. Сначала скачайте проект вместе с темой:
+
+```bash
+git clone --recurse-submodules https://github.com/Kirill-and1/web-portfolio.git
+cd web-portfolio
+hugo server
 ```
 
-Откройте адрес из вывода команды. Для сборки замените `server -D` на `--gc --minify`.
+После запуска откройте адрес, который появится в терминале (обычно http://localhost:1313/).
 
-При клонировании используйте `git clone --recurse-submodules АДРЕС_РЕПОЗИТОРИЯ` или выполните `git submodule update --init --recursive`.
-
-## GitHub Pages
-
-Создайте репозиторий в нужном аккаунте, загрузите в него проект вместе с подмодулем и выберите в Settings → Pages → Build and deployment → Source пункт **GitHub Actions**. После отправки в ветку `main` workflow соберёт и опубликует сайт. Адрес определяется автоматически.
-
-Материалы работ добавляются в `content/works/` в формате Markdown. Указывайте авторство и источники каждого материала.
+Автор: Кирилл Андреев, 2026.
