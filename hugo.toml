@@ -1,0 +1,43 @@
+baseURL = "http://localhost:1313/"
+locale = "ru"
+defaultContentLanguage = "ru"
+title = "Портфолио Кирилла Андреева"
+theme = "blowfish-theme"
+enableRobotsTXT = true
+
+[params]
+  colorScheme = "ocean"
+  defaultAppearance = "light"
+  autoSwitchAppearance = false
+  copyright = "© 2026 Кирилл Андреев"
+
+[params.author]
+  name = "Кирилл Андреев"
+  headline = "Учебное портфолио"
+
+[params.homepage]
+  layout = "profile"
+  showRecent = true
+  showRecentItems = 5
+
+[params.article]
+  showDate = false
+  showReadingTime = false
+  showWordCount = false
+
+[[menus.main]]
+  name = "Работы"
+  pageRef = "works"
+  weight = 10
+
+[[menus.main]]
+  name = "О портфолио"
+  pageRef = "about"
+  weight = 20
+
+[languages.en]
+  disabled = true
+
+[languages.ru]
+  label = "Русский"
+  weight = 1
